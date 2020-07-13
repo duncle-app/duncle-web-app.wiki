@@ -12,7 +12,7 @@ Library Table {
     state: string; // default to WI
     zip: number;
     email: string;
-    phone_number; // but display as (XXX)-XXX-XXXX
+    phone_number: string; // but display as (XXX)-XXX-XXXX
     extension: string;
     level: string;
     size: number;
