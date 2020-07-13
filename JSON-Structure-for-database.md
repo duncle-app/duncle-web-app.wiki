@@ -17,14 +17,14 @@ Library Table {
     level: string;
     size: number;
     date_next_contact: string; // todo - ??? or date
-    notes: Object;
-        user: User;
+    notes: Notes 1..*
+        user.id: string;
+        message: string
         date_created: string; // todo - ??? or date
     total_sales: number;
     last_sale: number;
     date_updated: string; // todo - ??? or date
-    rep: User;
-    user: User;
+    assignedRep: user.first_name;
 }
 ```
 
@@ -37,10 +37,10 @@ User Table {
     email: string;
     date_created: string;
     date_updated: string;
-    role: Role;
+    role: admin | user; (both are strings)
 }
 ```
 
 A `role` can be either:
-1. admin
-2. user
+1. admin: string;
+2. user: string;
