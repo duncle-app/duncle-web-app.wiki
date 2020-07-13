@@ -23,6 +23,7 @@ Library Table {
         date_created: string; // todo - ??? or date
     total_sales: number;
     last_sale: number;
+    date_last_sale: string; // todo - ??? or date
     date_updated: string; // todo - ??? or date
     assignedRep: user.first_name;
 }
