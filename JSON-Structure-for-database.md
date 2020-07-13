@@ -47,3 +47,5 @@ A `role` can be either:
 1. admin: string;
 2. user: string;
 ```
+
+Reference to the MasterDB: https://docs.google.com/spreadsheets/d/1dX9iQwnSj3fp_In-mPyLDKHry5mSe1DdSpvJNV3SvO8/edit#gid=811740251
