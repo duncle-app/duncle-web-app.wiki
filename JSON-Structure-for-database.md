@@ -42,5 +42,7 @@ User Table {
 ```
 
 A `role` can be either:
+```
 1. admin: string;
 2. user: string;
+```
