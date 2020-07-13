@@ -1,7 +1,7 @@
 ```
 Library Table {
     _id: string;
-    _rev?: string;
+    _rev: string;
     library: string;
     librarian: string;
     assistant: string;
