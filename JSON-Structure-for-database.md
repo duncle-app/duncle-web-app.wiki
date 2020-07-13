@@ -1,3 +1,4 @@
+```
 Library Table {
     _id: string;
     _rev?: string;
@@ -25,7 +26,9 @@ Library Table {
     rep: User;
     user: User;
 }
+```
 
+```
 User Table {
     _id: string;
     _rev?: string;
@@ -36,6 +39,7 @@ User Table {
     date_updated: string;
     role: Role;
 }
+```
 
 A `role` can be either:
 1. admin
