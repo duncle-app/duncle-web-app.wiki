@@ -2,7 +2,7 @@
 Library Table {
     _id: string;
     _rev?: string;
-    library: string;
+    libraryName: string;
     librarian: string;
     assistant: string;
     street: string;
