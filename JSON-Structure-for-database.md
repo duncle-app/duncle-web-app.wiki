@@ -32,7 +32,7 @@ Library Table {
 ```
 User Table {
     _id: string;
-    _rev?: string;
+    _rev: string;
     first_name: string;
     last_name: string;
     email: string;
