@@ -1,7 +1,7 @@
 ```
 Library Table {
     _id: string;
-    _rev: string;
+    _rev?: string;
     library: string;
     librarian: string;
     assistant: string;
@@ -12,18 +12,18 @@ Library Table {
     state: string; // default to WI
     zip: number;
     email: string;
-    phone: number; // but display as (XXX)-XXX-XXXX
+    phone_number; // but display as (XXX)-XXX-XXXX
     extension: string;
     level: string;
     size: number;
-    date_next_contact: string; // todo - ??? or date
-    notes: Notes 1..*
+    date_next_contact?: string; // todo - ??? or date
+    notes?: Notes 1..*
         user.id: string;
         message: string
         date_created: string; // todo - ??? or date
-    total_sales: number;
-    last_sale: number;
-    date_last_sale: string; // todo - ??? or date
+    total_sales?: number;
+    last_sale?: number;
+    date_last_sale?: string; // todo - ??? or date
     date_updated: string; // todo - ??? or date
     assignedRep: user.first_name;
 }
