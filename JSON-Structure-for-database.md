@@ -12,19 +12,19 @@ Library Table {
     state: string; // default to WI
     zip: number;
     email: string;
-    phone_number: string; // but display as (XXX)-XXX-XXXX
+    phoneNumber: string; // but display as (XXX)-XXX-XXXX
     extension: string;
     level: string;
     size: number;
-    date_next_contact?: string; // todo - ??? or date
+    dateNextContact?: string; // todo - ??? or date
     notes?: Notes 1..*
-        user.id: string;
-        message: string
-        date_created: string; // todo - ??? or date
-    total_sales?: number;
-    last_sale?: number;
-    date_last_sale?: string; // todo - ??? or date
-    date_updated: string; // todo - ??? or date
+    user._id: string;
+    message: string
+    dateCreated: string; // todo - ??? or date
+    totalSales?: number;
+    lastSale?: number;
+    dateLastSale?: string; // todo - ??? or date
+    dateUpdated: string; // todo - ??? or date
     assignedRep: user.first_name;
 }
 ```
