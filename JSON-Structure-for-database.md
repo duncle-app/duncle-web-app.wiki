@@ -35,6 +35,7 @@ User Table {
     _rev: string;
     first_name: string;
     last_name: string;
+    password: string;
     email: string;
     date_created: string;
     date_updated: string;
