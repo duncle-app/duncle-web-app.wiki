@@ -1,3 +1,4 @@
+# JSON Structure for database
 ```
 Library Table {
     _id: string;
