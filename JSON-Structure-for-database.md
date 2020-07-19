@@ -54,6 +54,7 @@ A `note` structure:
 id: number;
 message: string;
 dateCreated: string;
+author: string;
 ```
 
 Reference to the MasterDB: https://docs.google.com/spreadsheets/d/1dX9iQwnSj3fp_In-mPyLDKHry5mSe1DdSpvJNV3SvO8/edit#gid=811740251
