@@ -34,13 +34,14 @@ Library Table {
 User Table {
     _id: string;
     _rev: string;
-    first_name: string;
-    last_name: string;
+    firstName: string;
+    lastName: string;
     password: string;
     email: string;
-    date_created: string;
-    date_updated: string;
+    dateCreated: string;
+    dateUpdated: string;
     role: admin | user; (both are strings)
+    events:[]
 }
 ```
 
@@ -56,6 +57,20 @@ id: number;
 message: string;
 dateCreated: string;
 author: string;
+```
+
+An `event` structure:
+```
+id: number;
+name: string;
+date: isoDate;
+library: {
+  _id: string;
+  libraryName: string;
+}
+hasContacted: boolean;
+dateCreated: string;
+dateUpdated: string;
 ```
 
 Reference to the MasterDB: https://docs.google.com/spreadsheets/d/1dX9iQwnSj3fp_In-mPyLDKHry5mSe1DdSpvJNV3SvO8/edit#gid=811740251
