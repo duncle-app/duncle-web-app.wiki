@@ -63,9 +63,9 @@ An `event` structure:
 ```
 id: number;
 name: string;
-date: isoDate;
+startDate: isoDate;
+endDate?: isoDate;
 libraryId: string;
-libraryName: string;
 hasContacted: boolean;
 dateCreated: string;
 dateUpdated: string;
